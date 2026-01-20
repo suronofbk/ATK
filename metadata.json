@@ -1,0 +1,5 @@
+{
+  "name": "ATK Request System",
+  "description": "Employee Stationery Request System with stock management, approval workflow, and analytics.",
+  "requestFramePermissions": []
+}
